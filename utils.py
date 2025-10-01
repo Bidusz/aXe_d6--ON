@@ -1,0 +1,1 @@
+# utils.py — utilitáriosimport textwrapimport timedef wrap(text, width=78):    return textwrap.fill(text, width=width)def now():    return time.strftime("%Y-%m-%d %H:%M:%S")
